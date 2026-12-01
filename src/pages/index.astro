@@ -1,0 +1,70 @@
+---
+import '../style.css'
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>goobusthenoobus</title>
+	</head>
+	<body>
+		<main>
+			<p class="larp">
+				always coding. always learning.{' '}
+				<strong>always larping.</strong>
+			</p>
+			<h1 class="title">GoobusThe<span>Noobus</span></h1>
+			<p class="mute">my personal site for blogs and projects and stuff</p>
+
+			<div class="links">
+				<a href="/projects" class="projects-link">check out my projects!</a>
+				<a href="/blogs" class="blogs-link">read my blogs :)</a>
+			</div>
+			<hr />
+		</main>
+
+		<style>
+			main {
+				max-width: 80rem;
+				margin: 6rem auto 3rem;
+			}
+
+			.larp {
+				color: var(--color-light-accent);
+				margin: 1rem 0rem 3rem 0rem;
+			}
+
+			.title {
+				font-size: 4rem;
+				margin-bottom: 3rem;
+			}
+
+			.links {
+				display: flex;
+				gap: 1rem;
+				margin: 2rem 0rem 1rem
+			}
+
+			.links a {
+				padding: 0.5rem 1rem;
+				font-weight: 800;
+			}
+
+			.projects-link {
+				background-color: var(--color-light-accent);
+				color: #ffffff;
+				text-decoration: none;
+				border-radius: 20px;
+			}
+
+			.blogs-link {
+				color: var(--color-light-accent);
+				text-decoration: none;
+			}
+		</style>
+	</body>
+</html>

@@ -1,0 +1,40 @@
+/* Define colour palette */
+
+:root {
+    --color-light-background: #fefdfb;
+    --color-light-text: #100f0f;
+    --color-light-accent: #a1753a; /* Orange is my favourite colour */
+    --color-light-mute: #7f7d7d;
+    --color-light-border: #444343;
+}
+
+/* Fonts */
+
+@font-face {
+    font-family: 'inter';
+    src: url('/Inter_24pt-Light.ttf');
+}
+
+@font-face {
+    font-family: 'jetbrains mono';
+    src: url('/JetBrainsMonoNL-Regular.ttf');
+}
+
+html, body {
+    height: 100vh;
+
+    background-color: var(--color-light-background);
+    color: var(--color-light-text);
+    font-size: 1rem;
+    line-height: 1.1rem;
+
+    font-family: 'inter', system-ui;
+}
+
+hr {
+    color: var(--color-light-border);
+}
+
+.mute {
+    color: var(--color-light-mute);
+}
