@@ -1,4 +1,5 @@
 ---
+import Navbar from '../components/Navbar.astro';
 import '../style.css'
 ---
 
@@ -12,19 +13,58 @@ import '../style.css'
 		<title>goobusthenoobus</title>
 	</head>
 	<body>
+		<Navbar></Navbar>
 		<main>
 			<p class="larp">
-				always coding. always learning.{' '}
-				<strong>always larping.</strong>
+				Always coding. Always learning.{' '}
+				<strong>Always larping.</strong>
 			</p>
-			<h1 class="title">GoobusThe<span>Noobus</span></h1>
-			<p class="mute">my personal site for blogs and projects and stuff</p>
+			<h1 class="title">goobusthe<span>noobus</span></h1>
+			<p class="mute">my personal site for blogs and projects and stuff - made with minimalism in mind</p>
 
 			<div class="links">
-				<a href="/projects" class="projects-link">check out my projects!</a>
-				<a href="/blogs" class="blogs-link">read my blogs :)</a>
+				<a href="/projects" class="projects-link">Check out my projects!</a>
+				<a href="/blogs" class="blogs-link">Read my blogs :)</a>
 			</div>
 			<hr />
+			<div>
+				<h2>
+					Hello! :D
+				</h2>
+				<p>
+					I'm David, and I am a hobbyist programmer, amateur chess engine developer, 
+					and YSWS reviewer who likes building random stuff. I love minimalism (yum) 
+					and keep my code simple and readable.
+					<blockquote>
+						"An idiot admires complexity, a genius admires simplicity" - Terry A. Davis
+					</blockquote>
+				</p>
+			</div>
+			<div>
+				<h2>
+					About me 
+				</h2>
+				<ul>
+					<li>Pronouns: He/Him</li>
+					<li>I prefer understanding my code over blindly copying solutions</li>
+					<li>I am against the use of LLM generated code in my projects, as I 
+					accomplish nothing that way</li>
+					<li><strong>Philippians 4:13</strong> "I can do all things through him who strengthens me."</li>
+				</ul>
+			</div>
+			<div>
+				<h2>Technology Stack</h2>
+				<ul>
+					<li>
+						<strong>Languages:</strong> {' '} 
+						C++, Python, HTML/CSS/TypeScript, Java, C#, C and Assembly (A bit)
+					</li>
+					<li>
+						<strong>Tools:</strong> {' '} 
+						Git, Github, Linux, VSCode, CLion, PyCharm, Vim/NeoVim, Vite, Astro, Vue, ExcaliburJS
+					</li>
+				</ul>
+			</div>
 		</main>
 
 		<style>
@@ -46,7 +86,7 @@ import '../style.css'
 			.links {
 				display: flex;
 				gap: 1rem;
-				margin: 2rem 0rem 1rem
+				margin: 2rem 0rem 2rem
 			}
 
 			.links a {
@@ -64,6 +104,10 @@ import '../style.css'
 			.blogs-link {
 				color: var(--color-light-accent);
 				text-decoration: none;
+			}
+
+			p {
+				max-width: 50rem;
 			}
 		</style>
 	</body>

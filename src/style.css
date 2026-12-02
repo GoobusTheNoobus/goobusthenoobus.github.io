@@ -2,10 +2,12 @@
 
 :root {
     --color-light-background: #fefdfb;
+    --color-light-surface: #f2f1ee;
     --color-light-text: #100f0f;
     --color-light-accent: #a1753a; /* Orange is my favourite colour */
-    --color-light-mute: #7f7d7d;
+    --color-light-mute: #615f5f;
     --color-light-border: #444343;
+    --color-light-highlight: #47474719;
 }
 
 /* Fonts */
@@ -20,6 +22,12 @@
     src: url('/JetBrainsMonoNL-Regular.ttf');
 }
 
+*::selection {
+    background-color: var(--color-light-highlight);
+}
+
+/* global styles */
+
 html, body {
     height: 100vh;
 
@@ -29,12 +37,37 @@ html, body {
     line-height: 1.1rem;
 
     font-family: 'inter', system-ui;
+    margin: 0;
+    padding: 0;
 }
 
 hr {
-    color: var(--color-light-border);
+    background-color: var(--color-light-border);
+    height: 1px;
 }
 
 .mute {
     color: var(--color-light-mute);
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-top: 4rem;
+}
+
+blockquote {
+    padding: 1rem 2rem;
+    margin-left: 0;
+    border-left: 8px solid var(--color-light-accent);
+    color: var(--color-light-mute);
+    font-style: italic;
+    margin: 1.5rem 0;
+}
+
+li {
+    line-height: 1.3rem;
+}
+
+.monospace {
+    font-family: 'jetbrains mono', monospace;
 }
