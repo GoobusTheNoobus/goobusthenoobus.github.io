@@ -1,0 +1,113 @@
+---
+import Navbar from '../components/Navbar.astro';
+import '../style.css'
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>projects - goobusthenoobus</title>
+	</head>
+	<body>
+		<Navbar></Navbar>
+		<main>
+			<p class="above-title">
+                #wspeed #aura #fyp #hackclub #hashtag #iusearchbtw
+			</p>
+			<h1 class="title">my projects</h1>
+			<p class="mute">
+                random stuff i made
+            </p>
+
+			<div class="links">
+				<a href="/" class="home-link">&lt;- back to home</a>
+				<a href="/blogs" class="random-link">random page :P</a>
+			</div>
+			<hr />
+			<div>
+				<h2>
+					This site
+				</h2>
+                <p class="mute">-&gt; Astro, CSS, TypeScript</p>
+				<p>
+                    My personal site for blogs, projects, and other random stuff. 
+				</p>
+			</div>
+			<div>
+				<h2>
+					Waypoint
+				</h2>
+                <p class="mute">-&gt; HTML, CSS, TypeScript</p>
+				<p>
+                    A file encoder/decoder that converts a file into GPX format (used
+                    for GPS and stuff).
+				</p>
+			</div>
+			<div>
+				<h2>
+					Nous
+				</h2>
+                <p class="mute">-&gt; Rust</p>
+				<p>
+                    A general purpose programming language, created to learn Rust.
+				</p>
+			</div>
+            <div>
+				<h2>
+					Cubeeb
+				</h2>
+                <p class="mute">-&gt; C++</p>
+				<p>
+                    A UCI bitboard chess engine. It is pretty bad for an engine.
+				</p>
+			</div>
+		</main>
+
+		<style>
+			main {
+				max-width: 80rem;
+				margin: 6rem auto 3rem;
+			}
+
+			.above-title {
+				color: var(--color-light-accent);
+				margin: 1rem 0rem 3rem 0rem;
+			}
+
+			.title {
+				font-size: 4rem;
+				margin-bottom: 3rem;
+			}
+
+			.links {
+				display: flex;
+				gap: 1rem;
+				margin: 2rem 0rem 2rem
+			}
+
+			.links a {
+				padding: 0.5rem 1rem;
+				font-weight: 800;
+			}
+
+			.home-link {
+				background-color: var(--color-light-accent);
+				color: #ffffff;
+				text-decoration: none;
+				border-radius: 20px;
+			}
+
+			.random-link {
+				color: var(--color-light-accent);
+				text-decoration: none;
+			}
+
+			p {
+				max-width: 50rem;
+			}
+		</style>
+	</body>
+</html>
