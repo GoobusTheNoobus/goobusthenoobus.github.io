@@ -1,0 +1,40 @@
+---
+import '../style.css'
+---
+
+<footer>
+    <p>
+        © 2026 David Huang. All rights reserved.
+    </p>
+    <nav>
+        <p>
+            <a href="https://github.com/GoobusTheNoobus">my github</a> · {' '}
+            <a href="https://github.com/GoobusTheNoobus/goobusthenoobus.github.io">site repo</a>
+        </p>
+    </nav>
+</footer>
+
+<style>
+    footer {
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid var(--color-light-border);
+        margin-top: auto;
+        align-items: center;
+        color: var(--color-light-mute);
+        font-size: 0.9rem;
+    }
+
+    nav {
+        display: flex;
+    }
+
+    nav p a {
+        color: var(--color-light-mute);
+        text-decoration: none;
+    }
+
+    nav p a:hover {
+        color: var(--color-light-text);
+    }
+</style>

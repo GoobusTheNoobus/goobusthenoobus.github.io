@@ -4,7 +4,8 @@
     --color-light-background: #fefdfb;
     --color-light-surface: #f5f3ed;
     --color-light-text: #100f0f;
-    --color-light-accent: #a1753a; /* Orange is my favourite colour */
+    --color-light-accent: #b68444; /* Orange is my favourite colour */
+    --color-light-accent-dark: #d1ac7b;
     --color-light-mute: #615f5f;
     --color-light-border: #444343;
     --color-light-highlight: #47474719;
@@ -50,6 +51,10 @@ hr {
     color: var(--color-light-mute);
 }
 
+.spacing {
+    padding: 2rem;
+}
+
 h2 {
     font-size: 2.5rem;
     margin-top: 4rem;
@@ -70,4 +75,14 @@ li {
 
 .monospace {
     font-family: 'jetbrains mono', monospace;
+}
+
+a {
+    color: var(--color-light-accent);
+    text-decoration: none;
+    transition: 300ms ease;
+}
+
+a:hover {
+    color: var(--color-light-accent-dark);
 }
