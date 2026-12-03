@@ -3,8 +3,8 @@ import '../style.css'
 ---
 
 <nav>
-    <div class="branding">
-        <a href="/">goobusthenoobus</a>
+    <div class="theme">
+        Dark/Light that doesn't work :C
     </div>
 
     <div class="nav-links">
@@ -21,28 +21,12 @@ import '../style.css'
     nav {
         display: flex;
         justify-content: space-between;
-        background-color: var(--color-light-surface);
+        background-color: var(--color-surface);
 
-        margin: 0rem 0rem 2rem;
-        padding: 1rem 3rem 1rem 2rem;
+        margin: 0rem 0rem 0rem;
+        padding: 1.5rem 3rem 1.5rem 2rem;
     }
 
-    .branding a {
-        font-size: 2rem;
-        color: var(--color-light-accent);
-        text-decoration: none;
-        font-weight: 900;
-    }
-
-    .branding {
-        padding: 1rem;
-        transition: 200ms ease;
-    }
-
-    .branding:hover {
-        background-color: var(--color-light-highlight);
-        border-radius: 10px;
-    }
 
     .nav-links {
         display: flex;
@@ -51,7 +35,7 @@ import '../style.css'
     }
 
     .nav-links a {
-        color: var(--color-light-text);
+        color: var(--color-text);
         text-decoration: none;
         position: relative;
         display: inline-block;
@@ -67,7 +51,7 @@ import '../style.css'
         height: 4px;
         bottom: -6px;
         
-        background-color: var(--color-light-accent);
+        background-color: var(--color-accent);
         transform: scaleX(0);
 
         transform-origin: left;

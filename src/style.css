@@ -1,14 +1,14 @@
 /* Define colour palette */
 
 :root {
-    --color-light-background: #fefdfb;
-    --color-light-surface: #f5f3ed;
-    --color-light-text: #100f0f;
-    --color-light-accent: #b68444; /* Orange is my favourite colour */
-    --color-light-accent-dark: #d1ac7b;
-    --color-light-mute: #615f5f;
-    --color-light-border: #444343;
-    --color-light-highlight: #47474719;
+    --color-background: #fefdfb;
+    --color-surface: #f7f6f3;
+    --color-text: #100f0f;
+    --color-accent: #b68444; /* Orange is my favourite colour */
+    --color-accent-dark: #9c6a2a;
+    --color-mute: #615f5f;
+    --color-border: #444343;
+    --color-highlight: #47474719;
 }
 
 /* Fonts */
@@ -24,7 +24,7 @@
 }
 
 *::selection {
-    background-color: var(--color-light-highlight);
+    background-color: var(--color-highlight);
 }
 
 /* global styles */
@@ -32,23 +32,29 @@
 html, body {
     height: 100vh;
 
-    background-color: var(--color-light-background);
-    color: var(--color-light-text);
+    background-color: var(--color-background);
+    color: var(--color-text);
     font-size: 1rem;
-    line-height: 1.1rem;
+    line-height: 1.5rem;
 
     font-family: 'inter', system-ui;
     margin: 0;
     padding: 0;
 }
 
+main {
+    max-width: 80rem;
+    margin: 6rem auto 3rem;
+    padding: 0 2rem 0;
+}
+
 hr {
-    background-color: var(--color-light-border);
+    background-color: var(--color-border);
     height: 1px;
 }
 
 .mute {
-    color: var(--color-light-mute);
+    color: var(--color-mute);
 }
 
 .spacing {
@@ -63,8 +69,8 @@ h2 {
 blockquote {
     padding: 1rem 2rem;
     margin-left: 0;
-    border-left: 8px solid var(--color-light-accent);
-    color: var(--color-light-mute);
+    border-left: 8px solid var(--color-accent);
+    color: var(--color-mute);
     font-style: italic;
     margin: 1.5rem 0;
 }
@@ -78,11 +84,11 @@ li {
 }
 
 a {
-    color: var(--color-light-accent);
+    color: var(--color-accent);
     text-decoration: none;
     transition: 300ms ease;
 }
 
 a:hover {
-    color: var(--color-light-accent-dark);
+    color: var(--color-accent-dark);
 }

@@ -70,13 +70,9 @@ import '../style.css'
 		</main>
 
 		<style>
-			main {
-				max-width: 80rem;
-				margin: 6rem auto 3rem;
-			}
 
 			.larp {
-				color: var(--color-light-accent);
+				color: var(--color-accent);
 				margin: 1rem 0rem 3rem 0rem;
 			}
 
@@ -97,13 +93,15 @@ import '../style.css'
 			}
 
 			.projects-link {
-				background-color: var(--color-light-accent);
-				color: #ffffff;
+				background-color: var(--color-accent);
+				color: var(--color-background);
 				text-decoration: none;
 				border-radius: 20px;
 			}
 
-			.projects-link
+			.projects-link:hover {
+				background-color: var(--color-accent-dark);
+			}
 
 			p {
 				max-width: 50rem;
