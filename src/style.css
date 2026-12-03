@@ -7,7 +7,7 @@
     --color-surface: #f8f6f3;
     --color-text: #100f0f;
     --color-accent: #2eb144;
-    --color-accent-dark: #269c3a;
+    --color-accent-dark: #28923a;
     --color-mute: #615f5f;
     --color-border: #444343;
     --color-highlight: #47474719;
@@ -20,7 +20,7 @@
     --color-surface: #222222;
     --color-text: #f5f3ef;
     --color-accent: #cf8f45;
-    --color-accent-dark: #daa454; /* ironically lighter */
+    --color-accent-dark: #e7af5b; /* ironically lighter */
     --color-mute: #d4d2cd;
     --color-border: #bbbbbb;
     --color-highlight: #c8c7c719;
@@ -55,6 +55,8 @@ html, body {
     font-family: 'inter', system-ui;
     margin: 0;
     padding: 0;
+
+    transition: 200ms ease;
 }
 
 main {
@@ -64,8 +66,7 @@ main {
 }
 
 hr {
-    background-color: var(--color-border);
-    height: 1px;
+    background-color: var(--color-mute);
 }
 
 .mute {
@@ -106,4 +107,8 @@ a {
 
 a:hover {
     color: var(--color-accent-dark);
+}
+
+.inverted {
+    filter: invert(100%);
 }

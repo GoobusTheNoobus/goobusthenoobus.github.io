@@ -3,8 +3,8 @@ import '../style.css'
 ---
 
 <nav>
-    <button id="theme-toggle" aria-label="Toggle theme">
-        <p>Switch theme (replace with image)</p>
+    <button id="theme-toggle" aria-label="Toggle theme" class="monospace">
+        ☀
     </button>
 
     <div class="nav-links">
@@ -24,7 +24,24 @@ import '../style.css'
         background-color: var(--color-surface);
 
         margin: 0rem 0rem 0rem;
-        padding: 1.5rem 3rem 1.5rem 2rem;
+        padding: 1.5rem 4rem 1.5rem 2rem;
+        transition: 200ms ease;
+    }
+
+    #theme-toggle img {
+        width: 30px;
+        height: 30px;
+    }
+
+    #theme-toggle {
+        border: none;
+        background: none;
+        transition: 200ms ease;
+    }
+
+    #theme-toggle:hover {
+        background-color: var(--color-highlight);
+        border-radius: 10px;
     }
 
 

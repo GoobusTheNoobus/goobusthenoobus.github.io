@@ -35,16 +35,19 @@ const { title } = Astro.props;
                     : "light");
 
             root.classList.toggle("dark", theme === "dark");
+            if (theme == "dark") {
+                document.querySelector("#theme-toggle").innerHTML = "☾ Dark";
+            }
+            
 
             document.addEventListener("DOMContentLoaded", () => {
                 const button = document.querySelector("#theme-toggle");
-
+                
                 button?.addEventListener("click", () => {
                     const isDark = root.classList.toggle("dark");
 
                     localStorage.setItem("theme", isDark ? "dark" : "light");
-
-                    updateIcon();
+                    document.querySelector("#theme-toggle").innerHTML = isDark ? "☾ Dark" : "☀ Light";
                 });
             });
         </script>

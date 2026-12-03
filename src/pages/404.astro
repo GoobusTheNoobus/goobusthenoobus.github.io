@@ -1,0 +1,42 @@
+---
+import Page from "../layouts/Page.astro";
+---
+
+<Page title="404 - goobusthenoobus">
+    <p class="above-title">
+        <strong>
+            <a href="/">&lt;- back to known territory</a>
+        </strong>
+    </p>
+    <h1>404 - page not found!</h1>
+	<p class="mute">
+		the page you are looking for does not exist.
+	</p>
+    <div class="links">
+		<a href="/projects" class="projects-link">Check out my projects!</a>
+		<a href="/blogs" class="blogs-link">Read my blogs :)</a>
+	</div>
+</Page>
+<style>
+    .links {
+		display: flex;
+		gap: 1rem;
+		margin: 2rem 0rem 2rem
+	}
+
+	.links a {
+		padding: 0.5rem 1rem;
+		font-weight: 800;
+	}
+
+	.projects-link {
+		background-color: var(--color-accent);
+		color: var(--color-background);
+		text-decoration: none;
+		border-radius: 20px;
+	}
+
+	.projects-link:hover {
+		background-color: var(--color-accent-dark);
+	}
+</style>
