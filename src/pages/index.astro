@@ -1,111 +1,94 @@
 ---
-import Footer from '../components/Footer.astro';
-import Navbar from '../components/Navbar.astro';
-import '../style.css'
+import Page from "../layouts/Page.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>goobusthenoobus</title>
-	</head>
-	<body>
-		<Navbar></Navbar>
-		<main>
-			<p class="larp">
-				Always coding. Always learning.{' '}
-				<strong>Always larping.</strong>
-			</p>
-			<h1 class="title">goobusthenoobus</h1>
-			<p class="mute">my personal site for blogs and projects and stuff - made with minimalism in mind</p>
+<Page title="about - goobusthenoobus">
+	<p class="larp">
+		Always coding. Always learning.{' '}
+		<strong>Always larping.</strong>
+	</p>
+	<h1 class="title">goobusthenoobus</h1>
+	<p class="mute">my personal site for blogs and projects and stuff - made with minimalism in mind</p>
 
-			<div class="links">
-				<a href="/projects" class="projects-link">Check out my projects!</a>
-				<a href="/blogs" class="blogs-link">Read my blogs :)</a>
-			</div>
-			<hr />
-			<div>
-				<h2>
-					Hello! :D
-				</h2>
-				<p>
-					I'm David, and I am a hobbyist programmer, amateur chess engine developer, 
-					and YSWS reviewer who likes building random stuff. I love minimalism (yum) 
-					and keep my code simple and readable.
-					<blockquote>
-						"An idiot admires complexity, a genius admires simplicity" - Terry A. Davis
-					</blockquote>
-				</p>
-			</div>
-			<div>
-				<h2>
-					About me 
-				</h2>
-				<ul>
-					<li>Pronouns: He/Him</li>
-					<li>I prefer understanding my code over blindly copying solutions</li>
-					<li>I am against the use of LLM generated code in my projects, as I 
-					accomplish nothing that way</li>
-					<li><strong>Philippians 4:13</strong> "I can do all things through him who strengthens me."</li>
-				</ul>
-			</div>
-			<div>
-				<h2>Technology Stack</h2>
-				<ul>
-					<li>
-						<strong>Languages:</strong> {' '} 
-						C++, Python, HTML/CSS/TypeScript, Java, C#, C and Assembly (A bit)
-					</li>
-					<li>
-						<strong>Tools:</strong> {' '} 
-						Git, Github, Linux, VSCode, CLion, PyCharm, Vim/NeoVim, Vite, Astro, Vue, ExcaliburJS
-					</li>
-				</ul>
-			</div>
-			<div class="spacing"></div>
-			<Footer></Footer>
-		</main>
+	<div class="links">
+		<a href="/projects" class="projects-link">Check out my projects!</a>
+		<a href="/blogs" class="blogs-link">Read my blogs :)</a>
+	</div>
+	<hr />
+	<div>
+		<h2>
+			Hello! :D
+		</h2>
+		<p>
+			I'm David, and I am a hobbyist programmer, amateur chess engine developer, 
+			and YSWS reviewer who likes building random stuff. I love minimalism (yum) 
+			and keep my code simple and readable.
+			<blockquote>
+				"An idiot admires complexity, a genius admires simplicity" - Terry A. Davis
+			</blockquote>
+		</p>
+	</div>
+	<div>
+		<h2>
+			About me 
+		</h2>
+		<ul>
+			<li>Pronouns: He/Him</li>
+			<li>I prefer understanding my code over blindly copying solutions</li>
+			<li>I am against the use of LLM generated code in my projects, as I 
+			accomplish nothing that way</li>
+			<li><strong>Philippians 4:13</strong> "I can do all things through him who strengthens me."</li>
+		</ul>
+	</div>
+	<div>
+		<h2>Technology Stack</h2>
+		<ul>
+			<li>
+				<strong>Languages:</strong> {' '} 
+				C++, Python, HTML/CSS/TypeScript, Java, C#, C and Assembly (A bit)
+			</li>
+			<li>
+				<strong>Tools:</strong> {' '} 
+				Git, Github, Linux, VSCode, CLion, PyCharm, Vim/NeoVim, Vite, Astro, Vue, ExcaliburJS
+			</li>
+		</ul>
+	</div>
+</Page>
+<style>
+	.larp {
+		color: var(--color-accent);
+		margin: 1rem 0rem 3rem 0rem;
+	}
 
-		<style>
+	.title {
+		font-size: 4rem;
+		margin-bottom: 3rem;
+	}
 
-			.larp {
-				color: var(--color-accent);
-				margin: 1rem 0rem 3rem 0rem;
-			}
+	.links {
+		display: flex;
+		gap: 1rem;
+		margin: 2rem 0rem 2rem
+	}
 
-			.title {
-				font-size: 4rem;
-				margin-bottom: 3rem;
-			}
+	.links a {
+		padding: 0.5rem 1rem;
+		font-weight: 800;
+	}
 
-			.links {
-				display: flex;
-				gap: 1rem;
-				margin: 2rem 0rem 2rem
-			}
+	.projects-link {
+		background-color: var(--color-accent);
+		color: var(--color-background);
+		text-decoration: none;
+		border-radius: 20px;
+	}
 
-			.links a {
-				padding: 0.5rem 1rem;
-				font-weight: 800;
-			}
+	.projects-link:hover {
+		background-color: var(--color-accent-dark);
+	}
 
-			.projects-link {
-				background-color: var(--color-accent);
-				color: var(--color-background);
-				text-decoration: none;
-				border-radius: 20px;
-			}
+	p {
+		max-width: 50rem;
+	}
+</style>
 
-			.projects-link:hover {
-				background-color: var(--color-accent-dark);
-			}
-
-			p {
-				max-width: 50rem;
-			}
-		</style>
-	</body>
-</html>

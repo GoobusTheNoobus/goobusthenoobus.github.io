@@ -1,109 +1,92 @@
 ---
-import Footer from '../components/Footer.astro';
-import Navbar from '../components/Navbar.astro';
-import '../style.css'
+import Page from '../layouts/Page.astro'
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>about - goobusthenoobus</title>
-	</head>
-	<body>
-		<Navbar></Navbar>
-		<main>
-			<p class="above-title">
-				this page is about the site, not me
-			</p>
-			<h1 class="title">about</h1>
-			<p class="mute">
-                a little on why I made this site
-            </p>
+<Page title="about - goobusthenoobus">
+	<p class="above-title">
+		this page is about the site, not me
+	</p>
+	<h1 class="title">about</h1>
+	<p class="mute">
+		a little on why I made this site
+	</p>
 
-			<div class="links">
-				<a href="/" class="home-link">&lt;- back to home</a>
-				<a href="/blogs" class="random-link">random page :P</a>
-			</div>
-			<hr />
-			<div>
-				<h2>
-					Why I made this
-				</h2>
-				<p>
-                    Obviously, having a personal site is pretty cool. And, if its good 
-                    coding practice, putting your skills to the use to represent yourself 
-                    in the medium of a website. I actually had an old one, made when I
-                    was beginning high school. It wasn't that good, and the code became 
-                    pretty unmaintainable. It wasn't too bad, but I improve pretty fast, 
-                    especially since I code so much. It was no longer a good representation
-                    of my coding skills - I have grown past it.
-				</p>
+	<div class="links">
+		<a href="/" class="home-link">&lt;- back to home</a>
+		<a href="/blogs" class="random-link">random page :P</a>
+	</div>
+	<hr />
+	<div>
+		<h2>
+			Why I made this
+		</h2>
+		<p>
+			Obviously, having a personal site is pretty cool. And, if its good 
+			coding practice, putting your skills to the use to represent yourself 
+			in the medium of a website. I actually had an old one, made when I
+			was beginning high school. It wasn't that good, and the code became 
+			pretty unmaintainable. It wasn't too bad, but I improve pretty fast, 
+			especially since I code so much. It was no longer a good representation
+			of my coding skills - I have grown past it.
+		</p>
 
-                <p>
-                    This one was made with a different style in mind - minimalism. Not something
-                    that is full of buttons and UIs and moving text, but something that "just 
-                    works," is clean, readable, and nice to look at. They aren't mutually 
-                    exclusive, but apps created usually only embody one. This project attempts
-					to reconcile them, by having plain decent looking UI + an interactive terminal
-					that you can use to navigate the site (WIP).
-                </p>
+		<p>
+			This one was made with a different style in mind - minimalism. Not something
+			that is full of buttons and UIs and moving text, but something that "just 
+			works," is clean, readable, and nice to look at. They aren't mutually 
+			exclusive, but apps created usually only embody one. This project attempts
+			to reconcile them, by having plain decent looking UI + an interactive terminal
+			that you can use to navigate the site (WIP).
+		</p>
 
-				<p>
-					This site contains a list of my <a href="/projects">projects</a>. 
-					It might not be very well updated, but here you get a birds
-					eye view on (possibly) all of my projects, which should give you
-					a rough idea on my coding interests and skills.
-				</p>
+		<p>
+			This site contains a list of my <a href="/projects">projects</a>. 
+			It might not be very well updated, but here you get a birds
+			eye view on (possibly) all of my projects, which should give you
+			a rough idea on my coding interests and skills.
+		</p>
 
-				<p>
-					Check out my <a href="https://github.com/mr-chen-rui/Personal-Site-2">friend's site</a> {' '}
-					too! (its not released yet, the link takes you to the repo)
-				</p>
-			</div>
-            <div class="spacing"></div>
-            <Footer></Footer>
-		</main>
+		<p>
+			Check out my <a href="https://github.com/mr-chen-rui/Personal-Site-2">friend's site</a> {' '}
+			too! (its not released yet, the link takes you to the repo)
+		</p>
+	</div>
+</Page>
+<style>
+	.above-title {
+		color: var(--color-accent);
+		margin: 1rem 0rem 3rem 0rem;
+	}
 
-		<style>
+	.title {
+		font-size: 4rem;
+		margin-bottom: 3rem;
+	}
 
-			.above-title {
-				color: var(--color-accent);
-				margin: 1rem 0rem 3rem 0rem;
-			}
+	.links {
+		display: flex;
+		gap: 1rem;
+		margin: 2rem 0rem 2rem
+	}
 
-			.title {
-				font-size: 4rem;
-				margin-bottom: 3rem;
-			}
+	.links a {
+		padding: 0.5rem 1rem;
+		font-weight: 800;
+	}
 
-			.links {
-				display: flex;
-				gap: 1rem;
-				margin: 2rem 0rem 2rem
-			}
+	.home-link {
+		background-color: var(--color-accent);
+		color: #ffffff;
+		text-decoration: none;
+		border-radius: 20px;
+	}
 
-			.links a {
-				padding: 0.5rem 1rem;
-				font-weight: 800;
-			}
+	.home-link:hover {
+		background-color: var(--color-accent-dark);
+	}
 
-			.home-link {
-				background-color: var(--color-accent);
-				color: #ffffff;
-				text-decoration: none;
-				border-radius: 20px;
-			}
+	p {
+		max-width: 50rem;
+	}
+</style>
 
-            .home-link:hover {
-                background-color: var(--color-accent-dark);
-            }
-
-			p {
-				max-width: 50rem;
-			}
-		</style>
-	</body>
-</html>

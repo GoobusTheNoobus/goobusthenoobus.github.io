@@ -1,14 +1,29 @@
 /* Define colour palette */
 
+/* Light */
 :root {
+    color-scheme: light;
     --color-background: #fefdfb;
-    --color-surface: #f7f6f3;
+    --color-surface: #f8f6f3;
     --color-text: #100f0f;
-    --color-accent: #b68444; /* Orange is my favourite colour */
-    --color-accent-dark: #9c6a2a;
+    --color-accent: #2eb144;
+    --color-accent-dark: #269c3a;
     --color-mute: #615f5f;
     --color-border: #444343;
     --color-highlight: #47474719;
+}
+
+/* dark */
+:root.dark {
+    color-scheme: dark;
+    --color-background: #191919;
+    --color-surface: #222222;
+    --color-text: #f5f3ef;
+    --color-accent: #cf8f45;
+    --color-accent-dark: #daa454; /* ironically lighter */
+    --color-mute: #d4d2cd;
+    --color-border: #bbbbbb;
+    --color-highlight: #c8c7c719;
 }
 
 /* Fonts */
