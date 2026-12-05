@@ -1,0 +1,282 @@
+---
+import { Code } from 'astro:components';
+import Page from '../../layouts/Page.astro'
+---
+
+<Page title="my philosophy - goobusthenoobus">
+	<h1 class="title">Why I code - my philosophy</h1>
+	<p class="mute">
+		posted on 2026/12/04
+	</p>
+
+	<div class="links">
+		<a href="/" class="home-link">&lt;- back to home</a>
+		<a href="/blogs">&lt;- back to blogs</a>
+	</div>
+	<hr />
+	<h2>
+		Introduction
+	</h2>
+	<p>
+		Coding is something that I have liked since Grade 4. Most people tend to 
+		overestimate themselves when they were young, I was no exception. However,
+		as Grade 4 ended, I stopped coding and pursued my other passions. Perhaps
+		if ChatGPT was released earlier, I would continue coding, using AI to get
+		better. The truth was, compared to how much confidence I had, my real skills
+		were never used - I didn't know about Github, and I certainly didn't know
+		that you could host free on it. I barely knew anything, and I was in my own
+		little world, thinking that was it.
+	</p>
+
+	<p>
+		Later, in Grade 8, I returned to programming, in pursuit of programming a chess
+		engine. My first complete one was very bad, and it had lots of issues - which
+		is why I deleted it. I shouldn't have, since I already missed those times. 
+		The first time you discover an activity that brings this much joy and 
+		content is nostalgic for everyone. Seeing the code I wrote back then would probably
+		bring back so many memories - like the times when I got mad because the code 
+		just <strong>wouldn't</strong> work, and the times when I would develop at 
+		late at night when my parents are asleep, just for the code to actually be
+		really bad.
+	</p>
+
+	<h2>What did you just read?</h2>
+
+	<p>
+		Well, it's my "backstory," how I started coding in the
+		first place. Come on, I just needed something to fill the page. But, I did
+		express my regret of deleting my old repositories for not being satisfied 
+		with them - for it not having the right architecture, or it not being 
+		idiomatic, or whatever. It got messy, and it was spaghetti, and I wanted a 
+		"fresh start." I cared too much about having a clean Github, every piece
+		of code perfectly written, perfectly planned, and written so somebody could
+		look at it and it would make their day. 
+	</p>    
+
+	<p>
+		I think that perfectly represents how humans care too much about what others
+		think - even if they don't admit it. Like me, until I realized. Also, note
+		that I could have just made the repository private, forgotten about it, 
+		and still have the ability to look back at it and awe at how much I've 
+		improved since then. But my stupid ah really just "wanted a fresh start,"
+		deleted too many projects for me to all regret about. That "fresh start" 
+		mentality is something I want to get rid of, since nobody is perfect, and
+		the best way to show off anyway is to show off how far you've came.
+	</p>
+
+	<p>
+		Another thing I cared about so much is code cleanliness. I don't know if its
+		like a coding-OCD or just an obsession, but my code is always messy to me 
+		for some reason. Sometimes, its reasonable. I could use a <code>unique_ptr</code>{' '}
+		instead of allocating to the heap and praying I don't forget to <code>delete</code>{' '}
+		it. Other times, it would just be not enough vertical spacing, like in this code:
+	</p>
+
+	<Code 
+        code={`if (x == y && foo("this is string").value == SOME_MAGIC) {
+    do_something_cool(
+        x, y / 2, 
+        x * y + SOME_MAGIC, 
+        config.some_value ? x == 2 : foo(config.str));
+} else {
+    do_something_not_cool(
+        ...
+    ) 
+}`}
+        lang='cpp'
+        themes={{
+				light: 'one-light',
+				dark: 'one-dark-pro'
+			}
+		}
+		style="padding: 1.25rem; border-radius: 10px;"
+		defaultColor={false}
+    />	
+	<p>
+		This is why I would switch to Allman braces for a short period of time:
+	</p>
+	<Code 
+        code={`if (x == y && foo("this is string").value == SOME_MAGIC) 
+{
+    do_something_cool(
+        x, y / 2, 
+        x * y + SOME_MAGIC, 
+        config.some_value ? x == 2 : foo(config.str));
+} 
+		
+else 
+{
+    do_something_not_cool(
+        ...
+    ) 
+}`}
+        lang='cpp'
+        themes={{
+				light: 'one-light',
+				dark: 'one-dark-pro'
+			}
+		}
+		style="padding: 1.25rem; border-radius: 10px;"
+		defaultColor={false}
+    />	
+	<p>
+		This is just so much nice to look at in my opinions. The blocks are visually
+		seperated, so if you are 2-hours in a debugging session, your eyes
+		won't accidentally look at the <code>do_something_not_cool</code> when you 
+		actually want to look at the cool one.
+	</p>
+
+	<p>
+		But then, I grow tired of it, and end up switching back. And then its a cycle
+		of changing it, hence beginning the cycle of changing brace styles. I then
+		proceed to spend a substantial amount of time doing stylistic changes, which 
+		takes my time from actually working on the project. Eventually I give up,
+		and do a "fresh start," deleting everything, and recoding the same logic
+		from scratch. Then it gets deleted, and I recode it again. Each iteration
+		gets better, sure. But eventually, I get tired of writing the same code
+		over and over again, and I would give up the project as a whole, which is 
+		a huge waste for a potentially really good project idea.
+	</p>
+
+	<p>
+		I came across a channel named Hayyoth a couple of weeks ago. He made really
+		satisfying coding videos, almost ASMR. One thing stood out to me - that 
+		he was really "minimal." His setup contains a MacOS desktop with a plain 
+		grey background. He used Vim, not NeoVim. He manually switched between the 
+		terminal and the Vim tab. If programmers time travelled back to when stuff
+		like AI, intellisense, and language servers weren't invented yet, he wouldn't
+		mind at all. 
+	</p>
+
+	<p>
+		Then, I look at other people's code. Code found in codebases like LLVM
+		didn't match my style either. Imagine if that was my project, and I 
+		wanted to refactor it. That would take ages. I realized that its not
+		about the code being pretty, but the code working. If you disassemble
+		a TV, the insides wouldn't be pretty either. But the TV itself works.
+		Its got a good 4k screen and good audio, but the underlying mechanism
+		didn't look as good as the movie you could be watching on it if you 
+		didn't disassemble it.
+	</p>
+
+	<p>
+		My current philsophy in coding is this: write code that works, 
+		optimize/refactor later. Theres a distinction between writing 
+		imperfect code that would be improved later, versus writing 
+		unmaintainable code because you don't care about structure, you
+		<strong>only</strong> care whether the program works or not.
+	</p>
+
+	<h2>Why I code</h2>
+	<p>
+		Because it's fun! Nothing more, nothing less. I'm passionate about
+		it, because it gives you a sense of freedom. It's just like why
+		authors write books - they get to make up their own reality that
+		they control. But, that still doesn't prevent me from coding also
+		because of a deeper reason. We live because we were born and we 
+		could experience gifts, but we also live because we have explored
+		the depth of philosophy and human nature. As Socrates puts it, 
+		the unexamined life is not worth living.
+	</p>
+
+	<p>
+		I doubt that everyone who hasn't examined their life from a 
+		philosophical standpoint all feel that their lives are not
+		worth it to live. This fact, I suppose, does not contradict Socrates,
+		but rather proposes the fact that theres always 2 sides to things. I
+		would argue that people who examined the depth of life, live both 
+		because they are already living and can feel good things, but also 
+		because they have examined their life and found out that their
+		are intrinsic goods to life that are independent of suffering or
+		circumstances. They live not <strong>just</strong> because of
+		their examination, but their primitive sense of survival.
+	</p>
+
+	<p>
+		In the same way, I code because I find joy in coding, but also
+		because I believe the there are great depths to coding too. Everyone
+		views reality from the lens of their own worldview. I'm a 
+		Christian, so I look at things like mathematics, science, philosophy
+		from a unique perspective, attributing profoundness to them in the 
+		name of my beliefs. I'm not claiming to be good at those things, 
+		since I am just a larper. Math reflects logic surrounding objective 
+		numeric laws, which I believe is not created by God, nor above God, 
+		but is a co-eternal representation of His nature. Science then, reconciles 
+		those laws with laws of the temporary universe. The laws of gravity relies on 
+		gravity to exist in the first place.
+	</p>
+
+	<p>
+		In Christian theology, all humans are created in the image and likeliness of
+		God. This concept has various different interpretation and lots of debate
+		surrounding it. However, the general idea is that humans are distinct from
+		other animals like monkeys and primates, even though some species' DNA 
+		match very closely with human DNA. God is typically portrayed as the 
+		creator, making things the way they are. I think, that in a way, when humans
+		create cool stuff, like inventing technologies, writing literature, or 
+		composing music, they reflect God. The claim that humans are made in the 
+		likeliness of a creator makes sense, given our intrinsic hunger to create.
+		By intrinsic hunger, I mean the need to create. To create anything that
+		we could imagine. We are pretty good at doing it too. We aren't very 
+		smart in the grand scheme of things, yet we use our minimal intelligence 
+		and thinking capabilities to paint masterpieces. 
+	</p>
+
+	<p>
+		Obviously, to compare me writing my stupid little blogs to God creating
+		the heavens and the Earth would be completely irrelevant. But so is like
+		any human creation. But, just as the moon shine dimmer than the sun, 
+		the creation shines dimmer than the creator - because the moon doesn't 
+		really produce light, but reflects the light of the greater body, just 
+		as the human produces no light of its own, but reflects the nature of He,
+		who is greater.
+	</p>
+
+	<p>
+		The question of why somebody is like really open ended, but it all
+		comes down to "I have fun doing it," "it's cool and I want to impress
+		everyone," or "I saw a hacker movie &gt;:)." And those are totally valid
+		reasons, especially the last one. Yet, you could code because of those,
+		and recognize the nature of human's desires to create. 
+	</p>
+
+	<p>
+		I know, that was just me larping. But I described 
+		something that is potentially profound, and I hope you could derive
+		value from my thoughts on reality, human nature, and why I code.
+	</p>
+</Page>
+<style>
+
+	.title {
+		font-size: 4rem;
+		margin-bottom: 3rem;
+	}
+
+	.links {
+		display: flex;
+		gap: 1rem;
+		margin: 2rem 0rem 2rem
+	}
+
+	.links a {
+		padding: 0.5rem 1rem;
+		font-weight: 800;
+	}
+
+	.home-link {
+		background-color: var(--color-accent);
+		color: #ffffff;
+		text-decoration: none;
+		border-radius: 20px;
+	}
+
+	.home-link:hover {
+		background-color: var(--color-accent-dark);
+	}
+
+	p {
+		max-width: 50rem;
+	}
+</style>
+

@@ -56,7 +56,6 @@ html, body {
     margin: 0;
     padding: 0;
 
-    transition: 200ms ease;
 }
 
 main {
@@ -91,8 +90,20 @@ blockquote {
     margin: 1.5rem 0;
 }
 
+code {
+    font-family: 'jetbrains mono', monospace;
+}
+
 li {
     line-height: 1.3rem;
+}
+
+h1 {
+    line-height: 4rem;
+}
+
+h2 {
+    line-height: 3rem;
 }
 
 .monospace {
@@ -111,4 +122,16 @@ a:hover {
 
 .inverted {
     filter: invert(100%);
+}
+
+.astro-code,
+.astro-code span {
+    color: var(--shiki-light) !important;
+    background-color: var(--shiki-light-bg) !important;
+}
+
+html.dark .astro-code,
+html.dark .astro-code span {
+    color: var(--shiki-dark) !important;
+    background-color: var(--shiki-dark-bg) !important;
 }

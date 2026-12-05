@@ -35,10 +35,11 @@ const { title } = Astro.props;
                 (window.matchMedia("(prefers-color-scheme: dark)").matches
                     ? "dark"
                     : "light");
+            document.documentElement.dataset.theme = theme;
 
             root.classList.toggle("dark", theme === "dark");
             if (theme == "dark") {
-                document.querySelector("#theme-toggle").innerHTML = "☾ Dark";
+                document.querySelector("#theme-toggle").innerHTML = "☾ Change Mode";
             }
             
 
@@ -46,14 +47,20 @@ const { title } = Astro.props;
                 const button = document.querySelector("#theme-toggle");
                 
                 button?.addEventListener("click", () => {
-                    const isDark = root.classList.toggle("dark");
+                    const isDark = root.dataset.theme !== "dark";
+                    const theme = isDark ? "dark" : "light";
 
-                    localStorage.setItem("theme", isDark ? "dark" : "light");
-                    document.querySelector("#theme-toggle").innerHTML = isDark ? "☾ Dark" : "☀ Light";
+                    root.dataset.theme = theme;
+                    root.classList.toggle("dark", isDark);
+
+                    localStorage.setItem("theme", theme);
+                    button.innerHTML = isDark ? "☾ Change Mode" : "☀ Change Mode";
                 });
             });
 
         </script>
+        <style>
+        </style>
 	</body>
 </html>
 
