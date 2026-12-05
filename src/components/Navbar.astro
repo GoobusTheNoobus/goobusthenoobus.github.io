@@ -21,33 +21,36 @@ import '../style.css'
     nav {
         display: flex;
         justify-content: space-between;
+        align-items: center;
         background-color: var(--color-surface);
 
-        margin: 0rem 0rem 0rem;
-        padding: 2rem 4rem 2rem 2rem;
+        margin: 0;
+        padding: 1.5rem 2.5rem;
     }
 
     #theme-toggle {
-        border: none;
+        border: 1px solid transparent;
+        color: var(--color-text);
         background: none;
-        transition: 200ms ease;
+        transition: 180ms ease;
 
-        width: 12rem;
-        height: 2rem;
-        font-size: 1rem;
-        text-justify: center;
+        height: 2.25rem;
+        padding: 0 0.75rem;
+        font-size: 0.95rem;
+        font-family: inherit;
+        cursor: pointer;
+        border-radius: 8px;
     }
 
     #theme-toggle:hover {
         background-color: var(--color-highlight);
-        border-radius: 10px;
     }
 
 
     .nav-links {
         display: flex;
         gap: 2rem;
-        align-self: center;
+        align-items: center;
     }
 
     .nav-links a {
@@ -55,6 +58,7 @@ import '../style.css'
         text-decoration: none;
         position: relative;
         display: inline-block;
+        font-weight: 600;
     }
 
     /* cool underline effect */
@@ -64,17 +68,36 @@ import '../style.css'
         left: 0;
         
         width: 100%;
-        height: 4px;
+        height: 3px;
         bottom: -6px;
+        border-radius: 999px;
         
         background-color: var(--color-accent);
         transform: scaleX(0);
-
         transform-origin: left;
-        transition: 300ms ease;
+        transition: 180ms ease;
     }
 
-    .nav-links a:hover::after {
+    .nav-links a:hover {
+        color: var(--color-accent);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a:focus-visible::after {
         transform: scaleX(1);
+    }
+
+    @media (max-width: 700px) {
+        nav {
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem;
+        }
+
+        .nav-links {
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.75rem 1.25rem;
+        }
     }
 </style>

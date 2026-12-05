@@ -3,27 +3,29 @@
 /* Light */
 :root {
     color-scheme: light;
-    --color-background: #fefdfb;
-    --color-surface: #f8f6f3;
-    --color-text: #100f0f;
-    --color-accent: #2eb144;
-    --color-accent-dark: #28923a;
-    --color-mute: #615f5f;
-    --color-border: #444343;
-    --color-highlight: #47474719;
+    --color-background: #fcfcf8;
+    --color-surface: #f0f0f0;
+    --color-text: #182033;
+    --color-accent: #e08c2c;
+    --color-accent-dark: #dc9e54;
+    --color-on-accent: #ffffff;
+    --color-mute: #657089;
+    --color-border: #dfe4ec;
+    --color-highlight: #dfd8cc54;
 }
 
-/* dark */
+/* Dark */
 :root.dark {
     color-scheme: dark;
-    --color-background: #191919;
-    --color-surface: #222222;
-    --color-text: #f5f3ef;
-    --color-accent: #cf8f45;
-    --color-accent-dark: #e7af5b; /* ironically lighter */
-    --color-mute: #d4d2cd;
-    --color-border: #bbbbbb;
-    --color-highlight: #c8c7c719;
+    --color-background: #15171b;
+    --color-surface: #181c23;
+    --color-text: #edf2fa;
+    --color-accent: #91aaff;
+    --color-accent-dark: #bdcbff;
+    --color-on-accent: #111827;
+    --color-mute: #b2bdd0;
+    --color-border: #334157;
+    --color-highlight: #91aaff1f;
 }
 
 /* Fonts */
@@ -38,19 +40,23 @@
     src: url('/JetBrainsMonoNL-Regular.ttf');
 }
 
-*::selection {
+* {
+    box-sizing: border-box;
+}
+
+::selection {
     background-color: var(--color-highlight);
 }
 
 /* global styles */
 
 html, body {
-    height: 100vh;
+    min-height: 100vh;
 
     background-color: var(--color-background);
     color: var(--color-text);
     font-size: 1rem;
-    line-height: 1.5rem;
+    line-height: 1.6;
 
     font-family: 'inter', system-ui;
     margin: 0;
@@ -60,12 +66,14 @@ html, body {
 
 main {
     max-width: 80rem;
-    margin: 6rem auto 3rem;
-    padding: 0 2rem 0;
+    margin: 4.5rem auto 3rem;
+    padding: 0 2rem;
 }
 
 hr {
-    background-color: var(--color-mute);
+    border: 0;
+    height: 1px;
+    background-color: var(--color-border);
 }
 
 .mute {
@@ -76,8 +84,13 @@ hr {
     padding: 2rem;
 }
 
+h1, h2 {
+    text-wrap: balance;
+}
+
 h2 {
     font-size: 2.5rem;
+    line-height: 1.15;
     margin-top: 4rem;
 }
 
@@ -95,15 +108,11 @@ code {
 }
 
 li {
-    line-height: 1.3rem;
+    line-height: 1.5;
 }
 
 h1 {
-    line-height: 4rem;
-}
-
-h2 {
-    line-height: 3rem;
+    line-height: 1.1;
 }
 
 .monospace {
@@ -113,11 +122,17 @@ h2 {
 a {
     color: var(--color-accent);
     text-decoration: none;
-    transition: 300ms ease;
+    transition: 180ms ease;
 }
 
 a:hover {
     color: var(--color-accent-dark);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--color-highlight);
+    outline-offset: 4px;
 }
 
 .inverted {
